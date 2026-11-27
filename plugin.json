@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agy-skills",
+  "displayName": "Shared Skills",
+  "version": "0.1.0",
+  "description": "Reusable personal agent skills for iterative PR reviews and cross-repo workflows.",
+  "repository": "https://github.com/hdp/agy-skills"
+}
